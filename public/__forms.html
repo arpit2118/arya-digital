@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Form definitions</title>
+  </head>
+  <body>
+    <!--
+      Netlify Forms cannot see forms rendered by React, so this static copy
+      registers the "project-enquiry" form at deploy time. Keep the field names
+      in sync with src/lib/enquiry.ts and src/data/contact.ts.
+    -->
+    <form name="project-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="project-enquiry" />
+      <input type="hidden" name="subject" />
+      <input name="bot-field" />
+      <input type="text" name="name" />
+      <input type="text" name="business" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <select name="service"><option value="">-</option></select>
+      <select name="budget"><option value="">-</option></select>
+      <textarea name="details"></textarea>
+    </form>
+  </body>
+</html>
